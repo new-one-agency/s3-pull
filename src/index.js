@@ -8,12 +8,12 @@ const { downloadBucket } = require("./downloader");
 // 👇 Customize these with your own S3 bucket names and local folder names
 const BUCKETS = [
   {
-    name: "ton-trucking-prod-pri-bucket",
-    localDir: "priv",
+    name: "my-first-bucket",
+    localDir: "bucket1",
   },
   {
-    name: "ton-trucking-prod-pub-bucket",
-    localDir: "pub",
+    name: "my-second-bucket",
+    localDir: "bucket2",
   },
 ];
 
