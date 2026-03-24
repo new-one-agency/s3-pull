@@ -1,0 +1,25 @@
+{
+  "name": "s3-pull",
+  "version": "1.0.0",
+  "description": "⚡ Download entire AWS S3 buckets locally — preserving folder structure, with parallel streams & smart retries",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "aws",
+    "s3",
+    "download",
+    "backup",
+    "sync",
+    "mirror",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.750.0",
+    "cli-progress": "^3.12.0",
+    "dotenv": "^16.4.7"
+  }
+}
